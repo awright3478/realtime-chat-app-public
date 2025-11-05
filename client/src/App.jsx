@@ -256,7 +256,7 @@ function App() {
                   className={isLogin ? 'active' : ''}
                   onClick={() => setIsLogin(true)}
                 >
-                  Login
+                  Log-in
                 </button>
                 <button
                   className={!isLogin ? 'active' : ''}
